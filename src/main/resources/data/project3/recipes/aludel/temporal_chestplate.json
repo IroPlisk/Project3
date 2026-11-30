@@ -1,0 +1,7 @@
+{
+  "type": "project3:aludel",
+  "top_input": { "item": "project3:kinetic_chestplate", "count": 1 },
+  "bottom_input": { "item": "minecraft:temporal_matter", "count": 1 },
+  "result": { "item": "project3:temporal_chestplate", "count": 1 },
+  "cook_time": 200
+}

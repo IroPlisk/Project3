@@ -2,6 +2,7 @@ package com.iroplisk.project3;
 
 import com.iroplisk.project3.block.BlockEntities;
 import com.iroplisk.project3.entity.Project3Entities;
+import com.iroplisk.project3.inventory.ArmorPowers;
 import com.iroplisk.project3.inventory.Project3Sounds;
 import com.iroplisk.project3.item.Items;
 import com.iroplisk.project3.item.custom.DarkMatterAxe;
@@ -29,6 +30,7 @@ public class Project3 implements ModInitializer {
 		DarkMatterShovel.register();
 		DarkMatterAxe.register();
 		Project3Sounds.registerSounds();
+		ArmorPowers.register();
 		Items.itemReg();
 		CustomLootTables.CustomLootProject3();
 		CreativeTabProject3.CreativeTabReg();

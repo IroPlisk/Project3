@@ -34,7 +34,7 @@ public class AludelInterfaceHandler extends ScreenHandler {
         this.addSlot(new Slot(inventory, 0, 44, 18));  // Input
         this.addSlot(new Slot(inventory, 1, 44, 39)); // Comburent
         this.addSlot(new Slot(inventory, 2, 44, 74));  // Fuel
-        this.addSlot(new Slot(inventory, 3, 118, 37){ // output
+        this.addSlot(new Slot(inventory, 3, 120, 39){ // output
             @Override
             public boolean canInsert(ItemStack stack) {
                 return false;

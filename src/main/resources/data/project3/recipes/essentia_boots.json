@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "   ",
+    "DSD",
+    "D D"
+  ],
+  "key": {
+    "D": { "item": "project3:dark_matter"},
+    "S": { "item": "minecraft:netherite_scraps"}
+  },
+  "result": {
+    "item": "project3:essentia_boots",
+    "count": 1
+  }
+}

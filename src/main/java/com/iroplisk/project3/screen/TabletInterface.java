@@ -92,6 +92,8 @@ public class TabletInterface extends HandledScreen<TabletInterfaceHandler> {
                 context.drawItemTooltip(this.textRenderer, new ItemStack(buyable.get(itemIndex)), mouseX, mouseY);
             }
         }
+        renderBackground(context);
+        drawMouseoverTooltip(context, mouseX, mouseY);
     }
 
     @Override

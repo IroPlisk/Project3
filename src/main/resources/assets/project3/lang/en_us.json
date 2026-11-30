@@ -20,8 +20,11 @@
   "item.project3.dust_minium": "Minium Dust",
   "item.project3.dust_amaranthine": "Amaranthine Dust",
   "item.project3.dust_iridescent": "Iridescent Dust",
+
   "item.project3.proto_matter": "Proto Matter",
   "item.project3.dark_matter": "Dark Matter",
+  "item.project3.kinetic_matter": "Kinetic Matter",
+  "item.project3.temporal_matter": "Temporal Matter",
 
   "item.project3.dm_sword": "Dark Matter Sword",
   "item.project3.dm_pickaxe": "Dark Matter Pickaxe",
@@ -33,6 +36,19 @@
   "item.project3.dm_shears": "Dark Matter Shears",
   "item.project3.dm_fishing_rod": "Dark Matter Fishing Rod",
   "item.project3.dm_hammer": "Dark Matter Hammer",
+
+  "item.project3.essentia_helmet": "Essentia Helmet",
+  "item.project3.essentia_chestplate": "Essentia Chestplate",
+  "item.project3.essentia_leggings": "Essentia Leggings",
+  "item.project3.essentia_boots": "Essentia Boots",
+  "item.project3.kinetic_helmet": "Kinetic Helmet",
+  "item.project3.kinetic_chestplate": "Kinetic Chestplate",
+  "item.project3.kinetic_leggings": "Kinetic Leggings",
+  "item.project3.kinetic_boots": "Kinetic Boots",
+  "item.project3.temporal_helmet": "Temporal Helmet",
+  "item.project3.temporal_chestplate": "Temporal Chestplate",
+  "item.project3.temporal_leggings": "Temporal Leggings",
+  "item.project3.temporal_boots": "Temporal Boots",
 
   "block.project3.ash_stone": "Ash Infused Stone",
 

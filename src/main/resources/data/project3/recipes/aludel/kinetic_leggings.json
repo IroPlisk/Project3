@@ -1,0 +1,7 @@
+{
+  "type": "project3:aludel",
+  "top_input": { "item": "project3:essentia_leggings", "count": 1 },
+  "bottom_input": { "item": "minecraft:kinetic_matter", "count": 1 },
+  "result": { "item": "project3:kinetic_leggings", "count": 1 },
+  "cook_time": 100
+}

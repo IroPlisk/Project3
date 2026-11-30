@@ -1,0 +1,7 @@
+{
+  "type": "project3:aludel",
+  "top_input": { "item": "project3:proto_matter", "count": 1 },
+  "bottom_input": { "item": "minecraft:nether_star", "count": 1 },
+  "result": { "item": "project3:temporal_matter", "count": 1 },
+  "cook_time": 360
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "D D",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": { "item": "project3:dark_matter"},
+    "S": { "item": "minecraft:netherite_scraps"}
+  },
+  "result": {
+    "item": "project3:essentia_chestplate",
+    "count": 1
+  }
+}

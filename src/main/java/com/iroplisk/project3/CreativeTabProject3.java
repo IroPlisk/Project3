@@ -33,8 +33,11 @@ public class CreativeTabProject3 {
                 entries.add(Items.DUST_MINIUM);
                 entries.add(Items.DUST_AMARANTHINE);
                 entries.add(Items.DUST_IRIDESCENT);
+
                 entries.add(Items.PROTO_MATTER);
                 entries.add(Items.DARK_MATTER);
+                entries.add(Items.KINETIC_MATTER);
+                entries.add(Items.TEMPORAL_MATTER);
 
                 entries.add(Items.DM_SWORD);
                 entries.add(Items.DM_PICKAXE);
@@ -46,6 +49,19 @@ public class CreativeTabProject3 {
                 entries.add(Items.DM_SHEARS);
                 entries.add(Items.DM_FISHING_ROD);
                 entries.add(Items.DM_HAMMER);
+
+                entries.add(Items.ESSENTIA_BOOTS);
+                entries.add(Items.ESSENTIA_LEGGINGS);
+                entries.add(Items.ESSENTIA_CHESTPLATE);
+                entries.add(Items.ESSENTIA_HELMET);
+                entries.add(Items.KINETIC_BOOTS);
+                entries.add(Items.KINETIC_LEGGINGS);
+                entries.add(Items.KINETIC_CHESTPLATE);
+                entries.add(Items.KINETIC_HELMET);
+                entries.add(Items.TEMPORAL_BOOTS);
+                entries.add(Items.TEMPORAL_LEGGINGS);
+                entries.add(Items.TEMPORAL_CHESTPLATE);
+                entries.add(Items.TEMPORAL_HELMET);
 
                 entries.add(Blocks.ASH_STONE);
 
