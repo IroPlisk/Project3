@@ -34,7 +34,7 @@ public enum Project3ArmorMaterials implements ArmorMaterial {
         };
     }
 
-    @Override public int getDurability(ArmorItem.Type type) { return 0; }   // 0 = indestructible
+    @Override public int getDurability(ArmorItem.Type type) { return 0; }
     @Override public int getProtection(ArmorItem.Type type) { return protection[index(type)]; }
     @Override public int getEnchantability() { return enchantability; }
     @Override public SoundEvent getEquipSound() { return SoundEvents.ITEM_ARMOR_EQUIP_NETHERITE; }
